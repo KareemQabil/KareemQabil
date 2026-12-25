@@ -1,89 +1,43 @@
-<div align="center">
-  <img src="assets/infographics/profile-hero.svg" alt="Kareem Qabil profile banner" width="100%" />
-  <h1>Kareem Qabil</h1>
-  <p><strong>Software Engineer building ERP/POS systems, developer tools, Arabic-first interfaces, and automation products.</strong></p>
-  <p>
-    <a href="https://www.linkedin.com/in/kerimqabil/">LinkedIn</a>
-    |
-    <a href="https://kerimqabil.me">Portfolio</a>
-    |
-    <a href="https://github.com/KareemQabil/nerdpos-showcase">NerdPOS Showcase</a>
-    |
-    <a href="https://github.com/KareemQabil/devmurshid-showcase">DeVMurshid Showcase</a>
-  </p>
-</div>
+# Kareem Qabil
 
-## Selected public work
+Software engineer in Riyadh. I build interfaces that start from Arabic, and the business software behind them, in TypeScript and React.
+
+[Portfolio](https://kerimqabil.me) · [بالعربي](https://kerimqabil.me/ar/) · [LinkedIn](https://www.linkedin.com/in/kerimqabil/)
+
+## hayzoUI
+
+<a href="https://github.com/KareemQabil/hayzoUI">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KareemQabil/hayzoUI/main/design/brand/readme-banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/KareemQabil/hayzoUI/main/design/brand/readme-banner-light.svg" alt="hayzoUI" width="100%">
+  </picture>
+</a>
+
+An open-source interface system for Arabic. Setting `dir="rtl"` flips the page. hayzoUI handles what is still broken after that: numbers and money, mixed-direction text, search, plurals and the Hijri calendar.
+
+[Try it](https://hayzoui.vercel.app) · [88 documented Arabic interface problems](https://github.com/KareemQabil/hayzoUI/blob/main/docs/arabic/BLIND_SPOTS.md) · [What works today](https://github.com/KareemQabil/hayzoUI/blob/main/docs/STATUS.md) · Alpha
+
+## NerdPOS
+
+<a href="https://github.com/KareemQabil/nerdpos-showcase"><img src="assets/nerdpos.webp" alt="NerdPOS: the cashier screen in front of the floor map and the kitchen display" width="100%"></a>
+
+A point of sale for Egyptian restaurants, from the waiter's tablet to the owner's reports. The source is private.
+
+[See the showcase](https://github.com/KareemQabil/nerdpos-showcase)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/KareemQabil/nerdpos-showcase">
-        <img src="assets/showcases/nerdpos-live-pos.png" alt="NerdPOS checkout screenshot" width="100%" />
-      </a>
-      <br />
-      <strong>NerdPOS Showcase</strong>
-      <br />
-      Public-safe ERP/POS case study with real checkout, payment, receipt, inventory, and compliance surfaces.
+      <h2>Yosr</h2>
+      <a href="https://github.com/KareemQabil/yosrKSU"><img src="assets/yosr.webp" alt="Three phone screens from Yosr"></a>
+      <p>Student services for international students, designed for the phone. An unofficial prototype with made-up data.</p>
+      <p><a href="https://github.com/KareemQabil/yosrKSU">See the code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KareemQabil/freshflow-showcase">
-        <img src="assets/showcases/freshflow-purchase-orders.png" alt="FreshFlow purchase orders screenshot" width="100%" />
-      </a>
-      <br />
-      <strong>FreshFlow Showcase</strong>
-      <br />
-      Collaboration-led ERP case study covering purchasing, suppliers, inventory, drivers, and back-office operations.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KareemQabil/devmurshid-showcase">
-        <img src="assets/showcases/devmurshid-cli-help.png" alt="DeVMurshid CLI screenshot" width="100%" />
-      </a>
-      <br />
-      <strong>DeVMurshid Showcase</strong>
-      <br />
-      AI-assisted developer tooling case study with real CLI output, workflow stages, and safety-oriented delivery controls.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KareemQabil/nerdhris-showcase">
-        <img src="assets/showcases/nerdhris-payroll.png" alt="nerdHRIS payroll screenshot" width="100%" />
-      </a>
-      <br />
-      <strong>nerdHRIS Showcase</strong>
-      <br />
-      Arabic-first HRIS direction focused on employee records, payroll, and internal administrative workflows.
+      <h2>dilkök</h2>
+      <a href="https://github.com/KareemQabil/dilkok"><img src="assets/dilkok.webp" alt="The dilkök landing page"></a>
+      <p>Turkish from zero to B1, taught in Egyptian Arabic with human recordings. Free, no account.</p>
+      <p><a href="https://dilkok.vercel.app">Open the app</a> · <a href="https://github.com/KareemQabil/dilkok">See the code</a></p>
     </td>
   </tr>
 </table>
-
-## What I build
-
-- ERP/POS systems and business workflow software
-- React and TypeScript dashboards, admin panels, and internal tools
-- Arabic-first and RTL user interfaces
-- AI-assisted developer tools and CLI workflows
-- Automation products and educational tools for junior developers
-
-## Current focus
-
-- turning private product work into public-safe case studies with real screenshots and clear engineering narratives
-- building developer tools that help junior programmers debug, understand code, and ship with more structure
-- improving architecture quality, documentation, testing posture, and product workflow clarity
-
-## Public work strategy
-
-Some of my strongest business systems should not be published as raw repositories. The public side of this profile is built to show real interface evidence, workflow depth, and engineering judgment without exposing private business logic, customer-specific workflows, operational data, or sensitive infrastructure details.
-
-## Open next
-
-- [freshflow-showcase](https://github.com/KareemQabil/freshflow-showcase)
-- [nerdprm-showcase](https://github.com/KareemQabil/nerdprm-showcase)
-- [KareemQabil.github.io](https://github.com/KareemQabil/KareemQabil.github.io)
-- [kerimqabil.me](https://kerimqabil.me)
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/kerimqabil/
-- Portfolio: https://kerimqabil.me
