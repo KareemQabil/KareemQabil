@@ -33,7 +33,7 @@ A point of sale for Egyptian restaurants, from the waiter's tablet to the owner'
 
 Arabic invitations and guest management, from the sealed envelope to the door. It includes an invitation studio with 30 animated cards for 13 occasions. The source is private.
 
-[See Doyofy](https://kareemqabil.github.io/doyofy/)
+[See the showcase](https://github.com/KareemQabil/doyofy-showcase) · [Full page](https://kareemqabil.github.io/doyofy/)
 
 <table>
   <tr>
